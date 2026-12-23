@@ -9,3 +9,5 @@ The initial version is available as [v0.1.0](https://github.com/lsszz2100/releas
 - 2026-12-23 · [AutoLog](https://github.com/lsszz2100/autolog/commit/d4156b6bfc8cdab033d3784c9cd0cb110cda681b) — Fixed recognition and renumbering of `3) 준비물`. Five Python tests passed. Windows UI untested.
 
 - 2026-12-23 · [release-scope v0.2.0](https://github.com/lsszz2100/release-scope/releases/tag/v0.2.0) — Added personal data checks (ID numbers, cards, mobile numbers, home folder paths) and pipx installation. Twelve unit tests passed.
+
+- 2026-12-23 · [release-scope v0.2.1](https://github.com/lsszz2100/release-scope/releases/tag/v0.2.1) — Fixed a crash on full-width digits and missed numbers next to CJK text. Fifteen unit tests passed.
