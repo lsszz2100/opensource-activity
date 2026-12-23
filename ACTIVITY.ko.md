@@ -9,3 +9,5 @@
 - 2026-12-23 · [release-scope v0.2.0](https://github.com/lsszz2100/release-scope/releases/tag/v0.2.0) — 개인정보 검사(신분 번호, 카드 번호, 휴대폰 번호, 사용자 폴더 경로)와 pipx 설치를 추가했습니다. 단위 테스트 12개 통과.
 
 - 2026-12-23 · [release-scope v0.2.1](https://github.com/lsszz2100/release-scope/releases/tag/v0.2.1) — 전각 숫자에서 멈추던 문제와 한글에 붙은 번호를 놓치던 문제를 고쳤습니다. 단위 테스트 15개 통과.
+
+- 2026-12-23 · [skilltrigger v0.1.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.1.0) — Agent Skill 트리거 평가 도구입니다. 라벨 붙은 질의를 Claude Code로 돌려 Skill 도구 호출을 판정하고 질의별 PASS/FAIL을 표시하며 의존성이 없습니다. 테스트 38개 통과, Python 3.9–3.13 CI 통과, 예제 weekly-report 스킬 demo 실행 12/12 통과. 프로필 쇼케이스(lsszz2100/lsszz2100)를 12월 공개작과 현재 스타 수로 최신화했습니다.

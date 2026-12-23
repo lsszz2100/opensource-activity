@@ -9,3 +9,5 @@
 - 2026-12-23 · [release-scope v0.2.0](https://github.com/lsszz2100/release-scope/releases/tag/v0.2.0) — 個人情報の検査（ID 番号、カード番号、携帯電話番号、ホームフォルダーのパス）と pipx でのインストールを追加しました。単体テスト12件に合格。
 
 - 2026-12-23 · [release-scope v0.2.1](https://github.com/lsszz2100/release-scope/releases/tag/v0.2.1) — 全角数字で停止する問題と、日本語などに隣接する番号の見逃しを修正しました。単体テスト15件に合格。
+
+- 2026-12-23 · [skilltrigger v0.1.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.1.0) — Agent Skill の発火評価ツール。ラベル付きクエリを Claude Code で実行し、Skill ツール呼び出しを判定してクエリごとに PASS/FAIL を出します。依存なし。テスト38件合格、Python 3.9–3.13 の CI 成功、例の weekly-report スキルの demo 実行 12/12 合格。プロフィールのショーケース（lsszz2100/lsszz2100）を12月の公開作と現在のスター数に更新しました。

@@ -9,3 +9,5 @@
 - 2026-12-23 · [release-scope v0.2.0](https://github.com/lsszz2100/release-scope/releases/tag/v0.2.0) — 新增个人信息检查（身份号码、银行卡号、手机号、用户目录路径）以及 pipx 安装方式。12 项单元测试通过。
 
 - 2026-12-23 · [release-scope v0.2.1](https://github.com/lsszz2100/release-scope/releases/tag/v0.2.1) — 修复了遇到全角数字时崩溃，以及漏检紧邻中日韩文字的号码的问题。15 项单元测试通过。
+
+- 2026-12-23 · [skilltrigger v0.1.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.1.0) — Agent Skill 触发评估工具：用 Claude Code 运行带标签的查询，判定 Skill 工具调用并按查询输出 PASS/FAIL，零依赖。38 项测试通过，Python 3.9–3.13 的 CI 成功，示例 weekly-report 技能的 demo 运行 12/12 通过。已将个人主页展示（lsszz2100/lsszz2100）更新为 12 月的发布和当前星标数。
