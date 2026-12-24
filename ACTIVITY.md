@@ -13,3 +13,5 @@ The initial version is available as [v0.1.0](https://github.com/lsszz2100/releas
 - 2026-12-23 · [release-scope v0.2.1](https://github.com/lsszz2100/release-scope/releases/tag/v0.2.1) — Fixed a crash on full-width digits and missed numbers next to CJK text. Fifteen unit tests passed.
 
 - 2026-12-23 · [skilltrigger v0.1.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.1.0) — Trigger-rate evaluation harness for Agent Skills: labelled queries run through Claude Code, Skill tool-call detection, PASS/FAIL per query, zero dependencies. 38 tests passed; CI green on Python 3.9–3.13; the bundled weekly-report example passed 12/12 in the offline demo run. Updated the profile showcase (lsszz2100/lsszz2100) with the December releases and current star counts.
+
+- 2026-12-24 · [Release Scope ](https://github.com/lsszz2100/release-scope/commit/b80077009f05b979005c261055d61a83d5b41d22) · Fixed credential line numbers after blank lines. 16 tests passed (LF, CRLF).
