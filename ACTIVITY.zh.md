@@ -17,3 +17,5 @@
 - 2026-12-24 · [release-scope](https://github.com/lsszz2100/release-scope/commit/c82e3bb1b594b15ca6f6746f8fb19dc871e3e952) — 通过随机输入测试发现并修复了漏检手机号之后银行卡号的问题，同时改进了超长行的扫描速度。20 项测试通过。
 
 - 2026-12-24 · [skillweight v0.1.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.1.0) — Agent Skills 上下文重量检查器：按 Agent Skills 规范校验 SKILL.md 的 frontmatter，将启动元数据与正文 token 与预算比较，标出重叠的描述（词集合 Jaccard）和缺失的引用。无依赖，73 项测试通过，3 个示例 skill。提供英语、韩语、日语和中文文档。已添加 GitHub topics；Product Hunt、Reddit、Hacker News 发布草稿已准备（未发布）。
+
+- 2026-12-24 · [VibeHacking](https://github.com/lsszz2100/VibeHacking/commit/077d9daf0def1836ad5ddf6600933c7ec5859837) — 修复了战争游戏中 630 道题的分类显示为“undefined”的问题，并在 README 中添加了直接试玩链接。已在浏览器中验证。
