@@ -17,3 +17,5 @@ The initial version is available as [v0.1.0](https://github.com/lsszz2100/releas
 - 2026-12-24 · [Release Scope ](https://github.com/lsszz2100/release-scope/commit/b80077009f05b979005c261055d61a83d5b41d22) · Fixed credential line numbers after blank lines. 16 tests passed (LF, CRLF).
 
 - 2026-12-24 · [release-scope](https://github.com/lsszz2100/release-scope/commit/c82e3bb1b594b15ca6f6746f8fb19dc871e3e952) — Random-input tests found a missed card number after a phone number; fixed, along with slow scans of very long lines. 20 tests passed.
+
+- 2026-12-24 · [skillweight v0.1.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.1.0) — Context-weight checker for Agent Skills: validates SKILL.md frontmatter against the Agent Skills specification, estimates startup metadata and body tokens against a budget, flags overlapping descriptions (Jaccard on word sets) and missing references. Zero dependencies, 73 tests passed, three example skills. Documentation in English, Korean, Japanese and Chinese. GitHub topics added; launch drafts prepared for Product Hunt, Reddit and Hacker News (not posted).
