@@ -13,3 +13,5 @@
 - 2026-12-23 · [skilltrigger v0.1.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.1.0) — Agent Skill 트리거 평가 도구입니다. 라벨 붙은 질의를 Claude Code로 돌려 Skill 도구 호출을 판정하고 질의별 PASS/FAIL을 표시하며 의존성이 없습니다. 테스트 38개 통과, Python 3.9–3.13 CI 통과, 예제 weekly-report 스킬 demo 실행 12/12 통과. 프로필 쇼케이스(lsszz2100/lsszz2100)를 12월 공개작과 현재 스타 수로 최신화했습니다.
 
 - 2026-12-24 · [Release Scope ](https://github.com/lsszz2100/release-scope/commit/b80077009f05b979005c261055d61a83d5b41d22) · 빈 줄 뒤 자격증명의 줄 번호 오류를 수정했습니다. 테스트 16개 통과 (LF, CRLF).
+
+- 2026-12-24 · [release-scope](https://github.com/lsszz2100/release-scope/commit/c82e3bb1b594b15ca6f6746f8fb19dc871e3e952) — 무작위 입력 시험으로 휴대폰 번호 뒤 카드번호를 놓치는 문제를 찾아 고쳤고, 매우 긴 줄의 검사 속도도 개선했습니다. 테스트 20개 통과.

@@ -13,3 +13,5 @@
 - 2026-12-23 · [skilltrigger v0.1.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.1.0) — Agent Skill の発火評価ツール。ラベル付きクエリを Claude Code で実行し、Skill ツール呼び出しを判定してクエリごとに PASS/FAIL を出します。依存なし。テスト38件合格、Python 3.9–3.13 の CI 成功、例の weekly-report スキルの demo 実行 12/12 合格。プロフィールのショーケース（lsszz2100/lsszz2100）を12月の公開作と現在のスター数に更新しました。
 
 - 2026-12-24 · [Release Scope ](https://github.com/lsszz2100/release-scope/commit/b80077009f05b979005c261055d61a83d5b41d22) · 空行の後の認証情報の行番号を修正しました。 テスト16件合格 (LF, CRLF).
+
+- 2026-12-24 · [release-scope](https://github.com/lsszz2100/release-scope/commit/c82e3bb1b594b15ca6f6746f8fb19dc871e3e952) — ランダム入力テストで、電話番号の直後のカード番号を見逃す問題を発見し修正しました。非常に長い行の検査速度も改善しました。テスト20件合格。

@@ -13,3 +13,5 @@
 - 2026-12-23 · [skilltrigger v0.1.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.1.0) — Agent Skill 触发评估工具：用 Claude Code 运行带标签的查询，判定 Skill 工具调用并按查询输出 PASS/FAIL，零依赖。38 项测试通过，Python 3.9–3.13 的 CI 成功，示例 weekly-report 技能的 demo 运行 12/12 通过。已将个人主页展示（lsszz2100/lsszz2100）更新为 12 月的发布和当前星标数。
 
 - 2026-12-24 · [Release Scope ](https://github.com/lsszz2100/release-scope/commit/b80077009f05b979005c261055d61a83d5b41d22) · 修正了空行后凭据的行号。 16 项测试通过 (LF, CRLF).
+
+- 2026-12-24 · [release-scope](https://github.com/lsszz2100/release-scope/commit/c82e3bb1b594b15ca6f6746f8fb19dc871e3e952) — 通过随机输入测试发现并修复了漏检手机号之后银行卡号的问题，同时改进了超长行的扫描速度。20 项测试通过。
