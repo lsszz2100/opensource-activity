@@ -19,3 +19,5 @@
 - 2026-12-24 · [skillweight v0.1.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.1.0) — Agent Skills 上下文重量检查器：按 Agent Skills 规范校验 SKILL.md 的 frontmatter，将启动元数据与正文 token 与预算比较，标出重叠的描述（词集合 Jaccard）和缺失的引用。无依赖，73 项测试通过，3 个示例 skill。提供英语、韩语、日语和中文文档。已添加 GitHub topics；Product Hunt、Reddit、Hacker News 发布草稿已准备（未发布）。
 
 - 2026-12-24 · [VibeHacking](https://github.com/lsszz2100/VibeHacking/commit/077d9daf0def1836ad5ddf6600933c7ec5859837) — 修复了战争游戏中 630 道题的分类显示为“undefined”的问题，并在 README 中添加了直接试玩链接。已在浏览器中验证。
+
+- 2026-12-25 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/cd624aa2034c4ef8b7eced8f05bc6530d39c3050) — 每条规则都从上次匹配的位置开始计算换行符。21 项测试全部通过。

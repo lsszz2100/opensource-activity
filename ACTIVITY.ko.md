@@ -19,3 +19,5 @@
 - 2026-12-24 · [skillweight v0.1.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.1.0) — 에이전트 스킬 컨텍스트 무게 검사기: SKILL.md 프런트매터를 Agent Skills 규격에 맞는지 검증하고, 시작 메타데이터·본문 토큰을 예산과 비교하며, 겹치는 설명(단어 집합 Jaccard)과 누락 참조를 표시합니다. 의존성 없음, 테스트 73개 통과, 예제 스킬 3개. 영문·한국어·일본어·중국어 문서. GitHub 토픽 추가, Product Hunt·Reddit·Hacker News 런치 초안 준비(미게시).
 
 - 2026-12-24 · [VibeHacking](https://github.com/lsszz2100/VibeHacking/commit/077d9daf0def1836ad5ddf6600933c7ec5859837) — 워게임 문제 630개의 분류가 "undefined"로 보이던 문제를 고치고, README에 바로 플레이하는 링크를 넣었습니다. 브라우저로 확인했습니다.
+
+- 2026-12-25 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/cd624aa2034c4ef8b7eced8f05bc6530d39c3050) — 규칙별로 직전 일치 지점부터 줄바꿈을 세도록 개선했습니다. 테스트 21개가 통과했습니다.

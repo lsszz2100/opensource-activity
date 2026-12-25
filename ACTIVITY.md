@@ -21,3 +21,5 @@ The initial version is available as [v0.1.0](https://github.com/lsszz2100/releas
 - 2026-12-24 · [skillweight v0.1.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.1.0) — Context-weight checker for Agent Skills: validates SKILL.md frontmatter against the Agent Skills specification, estimates startup metadata and body tokens against a budget, flags overlapping descriptions (Jaccard on word sets) and missing references. Zero dependencies, 73 tests passed, three example skills. Documentation in English, Korean, Japanese and Chinese. GitHub topics added; launch drafts prepared for Product Hunt, Reddit and Hacker News (not posted).
 
 - 2026-12-24 · [VibeHacking](https://github.com/lsszz2100/VibeHacking/commit/077d9daf0def1836ad5ddf6600933c7ec5859837) — Fixed 630 wargame challenges that showed "undefined" as their category, and added direct play links to the READMEs. Verified in a headless browser.
+
+- 2026-12-25 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/cd624aa2034c4ef8b7eced8f05bc6530d39c3050) — Count newlines between credential matches within each rule. All 21 tests passed.

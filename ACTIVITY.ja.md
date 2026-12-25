@@ -19,3 +19,5 @@
 - 2026-12-24 · [skillweight v0.1.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.1.0) — エージェントスキルのコンテキスト重量チェッカー: SKILL.md のフロントマターを Agent Skills 仕様に照らして検証し、起動メタデータと本文のトークンを予算と比べ、重なる説明 (単語集合の Jaccard) と欠落した参照を示します。依存関係なし、テスト 73 件合格、例のスキル 3 件。英語・韓国語・日本語・中国語のドキュメント。GitHub トピック追加、Product Hunt・Reddit・Hacker News のローンチ草案を準備 (未投稿)。
 
 - 2026-12-24 · [VibeHacking](https://github.com/lsszz2100/VibeHacking/commit/077d9daf0def1836ad5ddf6600933c7ec5859837) — ウォーゲームの630問で分類が「undefined」と表示される問題を修正し、READMEに直接プレイできるリンクを追加しました。ブラウザで確認済みです。
+
+- 2026-12-25 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/cd624aa2034c4ef8b7eced8f05bc6530d39c3050) — 各ルールで前回の一致位置から改行を数えるようにしました。全21件のテストに合格しました。
