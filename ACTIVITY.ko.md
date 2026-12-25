@@ -21,3 +21,5 @@
 - 2026-12-24 · [VibeHacking](https://github.com/lsszz2100/VibeHacking/commit/077d9daf0def1836ad5ddf6600933c7ec5859837) — 워게임 문제 630개의 분류가 "undefined"로 보이던 문제를 고치고, README에 바로 플레이하는 링크를 넣었습니다. 브라우저로 확인했습니다.
 
 - 2026-12-25 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/cd624aa2034c4ef8b7eced8f05bc6530d39c3050) — 규칙별로 직전 일치 지점부터 줄바꿈을 세도록 개선했습니다. 테스트 21개가 통과했습니다.
+
+- 2026-12-25 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/583daf55605d3be212ba1b995e4b1942f6e2f6f6) — 손 라벨 21줄이 든 정답셋 평가기(nunchi.evaluate, python -m nunchi.run eval)를 추가하고 테스트 8개를 보강(총 36개), Python 3.11–3.13 CI와 CI 배지, README.ja.md·README.zh.md를 넣었습니다. 저장 기록 점수는 결정 21/21, 자격 7/8(ev-007 한 건은 검토자 라벨과 불일치), 차단 관문 12/12, 모델 호출 0회 침묵 12/12, 인용 16/16입니다.

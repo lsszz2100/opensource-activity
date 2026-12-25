@@ -21,3 +21,5 @@
 - 2026-12-24 · [VibeHacking](https://github.com/lsszz2100/VibeHacking/commit/077d9daf0def1836ad5ddf6600933c7ec5859837) — ウォーゲームの630問で分類が「undefined」と表示される問題を修正し、READMEに直接プレイできるリンクを追加しました。ブラウザで確認済みです。
 
 - 2026-12-25 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/cd624aa2034c4ef8b7eced8f05bc6530d39c3050) — 各ルールで前回の一致位置から改行を数えるようにしました。全21件のテストに合格しました。
+
+- 2026-12-25 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/583daf55605d3be212ba1b995e4b1942f6e2f6f6) — 手ラベル21行の正解セット評価器（nunchi.evaluate、python -m nunchi.run eval）を追加し、テスト8件を追加（計36件）、Python 3.11–3.13 の CI と CI バッジ、README.ja.md・README.zh.md を加えました。保存記録のスコアは決定 21/21、資格 7/8（ev-007 の1件はレビュアーラベルとの不一致）、遮断ゲート 12/12、モデル呼び出し0回の沈黙 12/12、引用 16/16 です。
