@@ -23,3 +23,5 @@
 - 2026-12-25 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/cd624aa2034c4ef8b7eced8f05bc6530d39c3050) — 每条规则都从上次匹配的位置开始计算换行符。21 项测试全部通过。
 
 - 2026-12-25 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/583daf55605d3be212ba1b995e4b1942f6e2f6f6) — 新增含 21 行人工标签的答案集评估器（nunchi.evaluate、python -m nunchi.run eval），补充 8 项测试（共 36 项），加入 Python 3.11–3.13 CI 与 CI 徽章，以及 README.ja.md、README.zh.md。存储记录得分：决定 21/21、资格 7/8（ev-007 一条与评审标签不一致）、拦截闸门 12/12、零调用沉默 12/12、引用 16/16。
+
+- 2026-12-26 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/5e35c14628011795d2634c36352ae6c2b998de1d) — 检测 shell 的 `export` 后用引号括起的凭据赋值。22 项测试全部通过。

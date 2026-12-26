@@ -25,3 +25,5 @@ The initial version is available as [v0.1.0](https://github.com/lsszz2100/releas
 - 2026-12-25 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/cd624aa2034c4ef8b7eced8f05bc6530d39c3050) — Count newlines between credential matches within each rule. All 21 tests passed.
 
 - 2026-12-25 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/583daf55605d3be212ba1b995e4b1942f6e2f6f6) — Added a gold-set evaluation harness (nunchi.evaluate, also python -m nunchi.run eval) with 21 hand-labelled rows, eight new tests (36 total), CI on Python 3.11–3.13, a CI badge, and README.ja.md and README.zh.md. Shipped records score decisions 21/21, eligibility 7/8 (one reviewer disagreement on ev-007), blocking gate 12/12, zero-call silences 12/12 and citations 16/16.
+
+- 2026-12-26 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/5e35c14628011795d2634c36352ae6c2b998de1d) — Detect quoted credential assignments after shell `export`. All 22 tests passed.
