@@ -25,3 +25,5 @@
 - 2026-12-25 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/583daf55605d3be212ba1b995e4b1942f6e2f6f6) — 손 라벨 21줄이 든 정답셋 평가기(nunchi.evaluate, python -m nunchi.run eval)를 추가하고 테스트 8개를 보강(총 36개), Python 3.11–3.13 CI와 CI 배지, README.ja.md·README.zh.md를 넣었습니다. 저장 기록 점수는 결정 21/21, 자격 7/8(ev-007 한 건은 검토자 라벨과 불일치), 차단 관문 12/12, 모델 호출 0회 침묵 12/12, 인용 16/16입니다.
 
 - 2026-12-26 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/5e35c14628011795d2634c36352ae6c2b998de1d) — 셸 `export` 뒤의 따옴표로 감싼 인증값 할당을 탐지합니다. 테스트 22개 통과.
+
+- 2026-12-26 · [kshorts-studio](https://github.com/lsszz2100/kshorts-studio/commit/b6ed4b4c1447fd9e19ee19cf004b6d71e10b4a57) — 보관함에 예약·발행 상태 필터, 길이 필터(30초 미만·30~60초·60초 이상), 상태별 개수와 총 길이 요약, 보이는 목록의 CSV 내보내기(UTF-8, 수식 주입 방지)를 추가했습니다. 테스트 36개 추가(총 462개 통과). GitHub Actions CI([ci.yml](https://github.com/lsszz2100/kshorts-studio/commit/9eb9d52b5a0b9172cb1ecfa6b611a20c682be746))를 Node 20·22에서 돌려 두 잡 모두 통과했고, CI 배지와 일본어·중국어 README 전체 문서를 넣었습니다.
