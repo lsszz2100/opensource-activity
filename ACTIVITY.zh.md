@@ -27,3 +27,5 @@
 - 2026-12-26 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/5e35c14628011795d2634c36352ae6c2b998de1d) — 检测 shell 的 `export` 后用引号括起的凭据赋值。22 项测试全部通过。
 
 - 2026-12-26 · [kshorts-studio](https://github.com/lsszz2100/kshorts-studio/commit/b6ed4b4c1447fd9e19ee19cf004b6d71e10b4a57) — 项目库新增已预约、已发布状态筛选，时长筛选（30 秒以下、30～60 秒、60 秒以上），按状态计数与总时长汇总，以及当前列表的 CSV 导出（UTF-8、防表格公式注入）。新增 36 项测试（共 462 项全部通过）。在 Node 20 与 22 上加入 GitHub Actions CI（[ci.yml](https://github.com/lsszz2100/kshorts-studio/commit/9eb9d52b5a0b9172cb1ecfa6b611a20c682be746)），两个任务均通过，并补充 CI 徽章与完整日语、中文 README。
+
+- 2026-12-27 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/a4fdd4b4c8e4b1662033976c3719a1d36abcc260) — 修复了 UTF-8 BOM 后首行凭据漏报的问题。全部 23 项测试通过。

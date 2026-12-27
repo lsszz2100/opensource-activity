@@ -29,3 +29,5 @@ The initial version is available as [v0.1.0](https://github.com/lsszz2100/releas
 - 2026-12-26 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/5e35c14628011795d2634c36352ae6c2b998de1d) — Detect quoted credential assignments after shell `export`. All 22 tests passed.
 
 - 2026-12-26 · [kshorts-studio](https://github.com/lsszz2100/kshorts-studio/commit/b6ed4b4c1447fd9e19ee19cf004b6d71e10b4a57) — Project library: filters for scheduled and published shorts, a length filter (under 30 s, 30–60 s, 60 s+), per-status counts with total runtime, and CSV export of the visible list (UTF-8, spreadsheet formula guard). 36 new checks (462 total, all passing). Added GitHub Actions CI ([ci.yml](https://github.com/lsszz2100/kshorts-studio/commit/9eb9d52b5a0b9172cb1ecfa6b611a20c682be746)) on Node 20 and 22 (install, build, type check, feature suite) — both jobs green — a CI badge, and full Japanese and Chinese READMEs.
+
+- 2026-12-27 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/a4fdd4b4c8e4b1662033976c3719a1d36abcc260) — Fixed missed first-line credentials in UTF-8 files with a BOM. All 23 tests passed.

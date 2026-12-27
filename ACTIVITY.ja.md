@@ -27,3 +27,5 @@
 - 2026-12-26 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/5e35c14628011795d2634c36352ae6c2b998de1d) — シェルの `export` に続く引用符付きの認証情報の代入を検出。テスト22件に合格。
 
 - 2026-12-26 · [kshorts-studio](https://github.com/lsszz2100/kshorts-studio/commit/b6ed4b4c1447fd9e19ee19cf004b6d71e10b4a57) — プロジェクトライブラリに予約・公開済みの状態フィルター、長さフィルター（30秒未満・30〜60秒・60秒以上）、状態別の件数と合計時間の要約、表示中の一覧の CSV 書き出し（UTF-8、数式インジェクション対策）を追加しました。テスト 36 件を追加（計 462 件すべて合格）。GitHub Actions CI（[ci.yml](https://github.com/lsszz2100/kshorts-studio/commit/9eb9d52b5a0b9172cb1ecfa6b611a20c682be746)）を Node 20・22 で追加して両ジョブが成功し、CI バッジと日本語・中国語の README 全文を整えました。
+
+- 2026-12-27 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/a4fdd4b4c8e4b1662033976c3719a1d36abcc260) — UTF-8 BOM 直後の認証情報を見逃す問題を修正しました。全23件のテストに合格しました。
