@@ -9,10 +9,10 @@ A public record of released tools, meaningful maintenance, validation and commun
 | Project | Description |
 | --- | --- |
 | [Release Scope](https://github.com/lsszz2100/release-scope) | Lightweight inspection of staged Git changes, with redacted credential findings. |
-| [Skilltrigger](https://github.com/lsszz2100/skilltrigger) | Trigger-rate evaluation for Agent Skills: labelled eval queries, PASS/FAIL per query, no dependencies. |
+| [Skilltrigger](https://github.com/lsszz2100/skilltrigger) | Trigger-rate evaluation for Agent Skills: labelled eval queries, PASS/FAIL per query, no dependencies. `--jobs N` parallel runs and `--save`/`--compare` baselines. |
 | [Skillweight](https://github.com/lsszz2100/skillweight) | Context-weight checker for Agent Skills: spec check, startup token estimate, description overlap, baseline snapshots with a `--max-growth` gate. Zero dependencies. |
 | [Grok Builders Kit](https://github.com/lsszz2100/grok-builders-kit) | Zero-dependency Python toolkit for the Grok API (api.grok.com): streaming, schema-guaranteed JSON, live search, image understanding, CLI and an MCP server. |
-| [Nunchi Agent](https://github.com/lsszz2100/nunchi-agent) | Grant and competition eligibility agent on LangChain Deep Agents: rule gate, quote checks, approval-gated email, gold-set evaluation. |
+| [Nunchi Agent](https://github.com/lsszz2100/nunchi-agent) | Grant and competition eligibility agent on LangChain Deep Agents: rule gate, quote checks, approval-gated email, gold-set evaluation, iCalendar deadline export (`/export.ics`). |
 | [K-Shorts Studio](https://github.com/lsszz2100/kshorts-studio) | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM. Project library with status and length filters, CSV export; GitHub Actions CI runs 462 feature checks. |
 
 See the language-specific activity records above for dated contributions.
