@@ -37,3 +37,5 @@
 - 2026-12-28 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/72a58a65bdaac3adbe418c4ce11fd85b64cb69c7) — 마감 캘린더 내보내기: `GET /export.ics`가 대시보드의 판단·검색·마감 임박·정렬 필터를 그대로 따라 다가오는 마감마다 종일 iCalendar 일정 하나씩을 씁니다. 침묵 처리 기록과 지난 마감은 빼고, 감지된 마감 연장을 반영하며 하루 전 알림이 붙습니다. 개별 기록은 `/d/<run_key>/calendar.ics`. RFC 5545 이스케이프와 75옥텟 접기 처리. 테스트 10개 추가(총 67개), Python 3.11–3.13 CI 통과, 4개 언어 README 갱신.
 
 - 2026-12-28 · [skilltrigger v0.3.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.3.0) ([커밋](https://github.com/lsszz2100/skilltrigger/commit/196b9ddbef1241b8428ad42852be9a13927f3b30)) — `--jobs N`으로 실제 에이전트 질의를 최대 N개 병렬 실행하면서 보고서 순서는 질의 파일 그대로 유지합니다(demo 에이전트는 그대로, JSON에 `jobs` 기록, 표 머리글에 `Jobs: N` 표시). 배리어 테스트를 포함한 테스트 7개 추가(총 59개), Python 3.9–3.13 CI 통과, 4개 언어 README·문서와 CHANGELOG·ACTIVITY 갱신.
+
+- 2026-12-28 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/435afd6e868a6da6ec395d104cd4de55c8eff9bf) — CR·CRLF·LF 혼용 시 자격 증명 누락과 행 번호 오류를 수정했습니다. 테스트 24건 통과.

@@ -37,3 +37,5 @@
 - 2026-12-28 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/72a58a65bdaac3adbe418c4ce11fd85b64cb69c7) — 締切カレンダーのエクスポート：`GET /export.ics` はダッシュボードの判定・検索・締切・並び替えフィルターをそのまま適用し、これから迎える締切ごとに終日 iCalendar 予定を 1 件ずつ生成します。沈黙処理の記録と過ぎた締切は除き、検出した締切延長を反映し、前日リマインダー付き。個別記録は `/d/<run_key>/calendar.ics`。RFC 5545 のエスケープと 75 オクテット折り返しに対応。テスト 10 件追加（計 67 件）、Python 3.11–3.13 の CI 成功、4 言語の README を更新。
 
 - 2026-12-28 · [skilltrigger v0.3.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.3.0) ([コミット](https://github.com/lsszz2100/skilltrigger/commit/196b9ddbef1241b8428ad42852be9a13927f3b30)) — `--jobs N` で実際のエージェントへのクエリを最大 N 件並行実行しつつ、レポート順はクエリファイルのまま（demo エージェントは不変、JSON に `jobs` を記録、表の見出しに `Jobs: N` を表示）。バリアテストを含むテスト 7 件追加（計 59 件）、Python 3.9–3.13 の CI 成功、4 言語の README・文書と CHANGELOG・ACTIVITY を更新。
+
+- 2026-12-28 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/435afd6e868a6da6ec395d104cd4de55c8eff9bf) — CR・CRLF・LF 混在時の認証情報の検出漏れと行番号のずれを修正。全24件のテストに合格。
