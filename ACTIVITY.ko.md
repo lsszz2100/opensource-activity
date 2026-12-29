@@ -39,3 +39,7 @@
 - 2026-12-28 · [skilltrigger v0.3.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.3.0) ([커밋](https://github.com/lsszz2100/skilltrigger/commit/196b9ddbef1241b8428ad42852be9a13927f3b30)) — `--jobs N`으로 실제 에이전트 질의를 최대 N개 병렬 실행하면서 보고서 순서는 질의 파일 그대로 유지합니다(demo 에이전트는 그대로, JSON에 `jobs` 기록, 표 머리글에 `Jobs: N` 표시). 배리어 테스트를 포함한 테스트 7개 추가(총 59개), Python 3.9–3.13 CI 통과, 4개 언어 README·문서와 CHANGELOG·ACTIVITY 갱신.
 
 - 2026-12-28 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/435afd6e868a6da6ec395d104cd4de55c8eff9bf) — CR·CRLF·LF 혼용 시 자격 증명 누락과 행 번호 오류를 수정했습니다. 테스트 24건 통과.
+
+- 2026-12-29 · [Skillweight v0.3.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.3.0) ([커밋](https://github.com/lsszz2100/skillweight/commit/6d45f0e59a615ad3579059967102c5b25b730a2d)) — 필요할 때 읽는 참조 파일의 토큰 무게(`Refs` 열, JSON `reference_tokens`), 본문 중복 `W055`·미참조 파일 `W056` 경고, `--ignore GLOB`을 추가했습니다. 테스트 108건, Python 3.9–3.13 CI.
+
+- 2026-12-29 · [Release Scope v0.3.0](https://github.com/lsszz2100/release-scope/releases/tag/v0.3.0) ([커밋](https://github.com/lsszz2100/release-scope/commit/c9d4f2fd7d74bb58b6de03dda27c670826c64a65)) — 커밋 범위(풀 리퀘스트)를 끝 커밋 트리에서 검사하는 `--range A..B`, `HEAD` 추적 파일 전체 검사 `--all`, 커밋 전 훅 `--install-hook`·`--uninstall-hook`, 하위 폴더에서도 저장소 기준 상대 경로를 추가했습니다. 테스트 34건.

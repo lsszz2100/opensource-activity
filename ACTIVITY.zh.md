@@ -39,3 +39,7 @@
 - 2026-12-28 · [skilltrigger v0.3.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.3.0) ([提交](https://github.com/lsszz2100/skilltrigger/commit/196b9ddbef1241b8428ad42852be9a13927f3b30)) — `--jobs N` 最多并行运行 N 条针对真实智能体的查询，报告顺序仍与查询文件一致（demo 智能体不变，JSON 记录 `jobs`，表头显示 `Jobs: N`）。新增 7 项测试（共 59 项，含证明并发执行的屏障测试），Python 3.9–3.13 CI 通过，四种语言 README、文档、CHANGELOG 与 ACTIVITY 已更新。
 
 - 2026-12-28 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/435afd6e868a6da6ec395d104cd4de55c8eff9bf) — 修复了混用 CR、CRLF 和 LF 时的凭据漏报和行号错误。全部 24 项测试通过。
+
+- 2026-12-29 · [Skillweight v0.3.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.3.0) ([提交](https://github.com/lsszz2100/skillweight/commit/6d45f0e59a615ad3579059967102c5b25b730a2d)) — 新增按需读取的引用文件 token 权重（`Refs` 列、JSON `reference_tokens`）、正文重复 `W055` 与未引用文件 `W056` 警告、`--ignore GLOB`。108 项测试，Python 3.9–3.13 CI。
+
+- 2026-12-29 · [Release Scope v0.3.0](https://github.com/lsszz2100/release-scope/releases/tag/v0.3.0) ([提交](https://github.com/lsszz2100/release-scope/commit/c9d4f2fd7d74bb58b6de03dda27c670826c64a65)) — 新增从末端提交的树检查提交范围（PR）的 `--range A..B`、检查 `HEAD` 全部跟踪文件的 `--all`、提交前钩子 `--install-hook`·`--uninstall-hook`、子目录下使用仓库相对路径。34 项测试。

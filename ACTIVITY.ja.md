@@ -39,3 +39,7 @@
 - 2026-12-28 · [skilltrigger v0.3.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.3.0) ([コミット](https://github.com/lsszz2100/skilltrigger/commit/196b9ddbef1241b8428ad42852be9a13927f3b30)) — `--jobs N` で実際のエージェントへのクエリを最大 N 件並行実行しつつ、レポート順はクエリファイルのまま（demo エージェントは不変、JSON に `jobs` を記録、表の見出しに `Jobs: N` を表示）。バリアテストを含むテスト 7 件追加（計 59 件）、Python 3.9–3.13 の CI 成功、4 言語の README・文書と CHANGELOG・ACTIVITY を更新。
 
 - 2026-12-28 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/435afd6e868a6da6ec395d104cd4de55c8eff9bf) — CR・CRLF・LF 混在時の認証情報の検出漏れと行番号のずれを修正。全24件のテストに合格。
+
+- 2026-12-29 · [Skillweight v0.3.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.3.0) ([コミット](https://github.com/lsszz2100/skillweight/commit/6d45f0e59a615ad3579059967102c5b25b730a2d)) — オンデマンドで読む参照ファイルのトークン重量（`Refs` 列、JSON の `reference_tokens`）、本文重複 `W055`・未参照ファイル `W056` の警告、`--ignore GLOB` を追加。テスト 108 件、Python 3.9–3.13 の CI。
+
+- 2026-12-29 · [Release Scope v0.3.0](https://github.com/lsszz2100/release-scope/releases/tag/v0.3.0) ([コミット](https://github.com/lsszz2100/release-scope/commit/c9d4f2fd7d74bb58b6de03dda27c670826c64a65)) — コミット範囲（PR）を末尾コミットのツリーから検査する `--range A..B`、`HEAD` の追跡ファイル全体を検査する `--all`、コミット前フック `--install-hook`・`--uninstall-hook`、サブディレクトリからのリポジトリ相対パスを追加。テスト 34 件。
