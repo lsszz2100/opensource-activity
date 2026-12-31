@@ -50,3 +50,5 @@
 - 2026-12-31 · [skillweight v0.4.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.4.0) ([提交](https://github.com/lsszz2100/skillweight/commit/6bde68f27642c89a1bfec0dd1fe0e5674360eef3)) — `--sarif FILE` 写出 GitHub 代码扫描用的 SARIF 2.1.0 日志：每条发现一条结果（`ruleId`、级别、消息、位于工作目录下时为相对路径的 `SKILL.md`），规则列表只含本次扫描出现的代码；`--sarif -` 以标准输出代替文本报告（不能与 `--json` 同用），`W060` 预算警告等扫描级发现不带位置报告。新增 9 项测试（共 117 项）；Python 3.9–3.13 CI 通过；README、四语言文档与 CHANGELOG 更新。
 
 - 2026-12-31 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/b96cccca06e7a590073f9040d506e1bf060f60c2) — JSON 导出：`GET /export.json` 把仪表盘筛选、排序后的结果以结构化 JSON 返回（`exported_at`、`count`、`total`、当前 `filters`，以及每条记录的决定与韩文标签、资格、公告名、主办/主管/门户/URL、反映延期检测的截止日期、`days_left`、`next_action`、`approval_status`、已验证与总引用数、`llm_calls`、`reason`）。**JSON 내보내기** 链接保留当前筛选。新增 8 项测试（共 75 项）；Python 3.11–3.13 CI 通过；四语言 README 更新。
+
+- 2026-12-31 · [Release Scope](https://github.com/lsszz2100/release-scope/blob/main/tests/test_release_scope.py) — 测试用临时仓库现已隔离 Git 全局配置，原先因钩子失败的 9 项测试均已通过。 31 项通过，3 项跳过.

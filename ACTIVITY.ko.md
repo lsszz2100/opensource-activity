@@ -50,3 +50,5 @@
 - 2026-12-31 · [skillweight v0.4.0](https://github.com/lsszz2100/skillweight/releases/tag/v0.4.0) ([커밋](https://github.com/lsszz2100/skillweight/commit/6bde68f27642c89a1bfec0dd1fe0e5674360eef3)) — `--sarif FILE`이 GitHub 코드 스캐닝용 SARIF 2.1.0 로그를 씁니다: 발견 사항마다 결과 하나(`ruleId`, 등급, 메시지, 작업 디렉터리 안이면 그 기준 상대 `SKILL.md` 경로), 규칙 목록은 이번 스캔에서 나온 코드만. `--sarif -`은 텍스트 보고서 대신 표준 출력(`--json`과 동시 불가), `W060` 예산 경고 같은 스캔 전체 발견 사항은 위치 없이 보고. 새 테스트 9개(총 117개); Python 3.9–3.13 CI 통과; README·4개 언어 문서·CHANGELOG 갱신.
 
 - 2026-12-31 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/b96cccca06e7a590073f9040d506e1bf060f60c2) — JSON 내보내기: `GET /export.json`이 대시보드의 필터·정렬 결과를 구조화 JSON으로 돌려줍니다(`exported_at`, `count`, `total`, 적용된 `filters`, 기록마다 판단과 한국어 라벨, 자격, 공고명, 주최·주관·포털·URL, 연장 감지가 반영된 마감, `days_left`, `next_action`, `approval_status`, 검증·전체 인용 수, `llm_calls`, `reason`). **JSON 내보내기** 링크가 현재 필터를 유지합니다. 새 테스트 8개(총 75개); Python 3.11–3.13 CI 통과; 4개 언어 README 갱신.
+
+- 2026-12-31 · [Release Scope](https://github.com/lsszz2100/release-scope/blob/main/tests/test_release_scope.py) — 테스트용 임시 저장소에서 전역 Git 설정을 격리했습니다. 전역 훅으로 실패하던 9건이 통과했습니다. 31건 통과, 3건 건너뜀.
