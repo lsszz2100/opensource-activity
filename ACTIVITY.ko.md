@@ -52,3 +52,5 @@
 - 2026-12-31 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/b96cccca06e7a590073f9040d506e1bf060f60c2) — JSON 내보내기: `GET /export.json`이 대시보드의 필터·정렬 결과를 구조화 JSON으로 돌려줍니다(`exported_at`, `count`, `total`, 적용된 `filters`, 기록마다 판단과 한국어 라벨, 자격, 공고명, 주최·주관·포털·URL, 연장 감지가 반영된 마감, `days_left`, `next_action`, `approval_status`, 검증·전체 인용 수, `llm_calls`, `reason`). **JSON 내보내기** 링크가 현재 필터를 유지합니다. 새 테스트 8개(총 75개); Python 3.11–3.13 CI 통과; 4개 언어 README 갱신.
 
 - 2026-12-31 · [Release Scope](https://github.com/lsszz2100/release-scope/blob/main/tests/test_release_scope.py) — 테스트용 임시 저장소에서 전역 Git 설정을 격리했습니다. 전역 훅으로 실패하던 9건이 통과했습니다. 31건 통과, 3건 건너뜀.
+
+- 2027-01-01 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/914160c2622426f0fdabec4bdd58c1e3f29bf546) — HEAD 전체 검사 결과를 변경 경로로 잘못 표시하던 문제를 수정했습니다. unittest ✅ 31 · ⏭ 3 (Hypothesis)

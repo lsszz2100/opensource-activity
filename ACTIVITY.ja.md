@@ -52,3 +52,5 @@
 - 2026-12-31 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/b96cccca06e7a590073f9040d506e1bf060f60c2) — JSON エクスポート：`GET /export.json` がダッシュボードのフィルター・並び順の結果を構造化 JSON で返します（`exported_at`、`count`、`total`、適用した `filters`、記録ごとの判定と韓国語ラベル、資格、公告名、主催・主管・ポータル・URL、延長検出を反映した締切、`days_left`、`next_action`、`approval_status`、検証済み・全引用数、`llm_calls`、`reason`）。**JSON 내보내기** リンクは現在のフィルターを保ちます。新規テスト 8 件（計 75 件）；Python 3.11–3.13 の CI 合格；4 言語 README 更新。
 
 - 2026-12-31 · [Release Scope](https://github.com/lsszz2100/release-scope/blob/main/tests/test_release_scope.py) — テスト用の一時リポジトリで Git のグローバル設定を分離し、フックで失敗した9件が通りました。 31件成功、3件スキップ.
+
+- 2027-01-01 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/914160c2622426f0fdabec4bdd58c1e3f29bf546) — HEAD の全追跡パスを変更パスと表示する誤りを修正しました。 unittest ✅ 31 · ⏭ 3 (Hypothesis)

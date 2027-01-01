@@ -52,3 +52,5 @@
 - 2026-12-31 · [nunchi-agent](https://github.com/lsszz2100/nunchi-agent/commit/b96cccca06e7a590073f9040d506e1bf060f60c2) — JSON 导出：`GET /export.json` 把仪表盘筛选、排序后的结果以结构化 JSON 返回（`exported_at`、`count`、`total`、当前 `filters`，以及每条记录的决定与韩文标签、资格、公告名、主办/主管/门户/URL、反映延期检测的截止日期、`days_left`、`next_action`、`approval_status`、已验证与总引用数、`llm_calls`、`reason`）。**JSON 내보내기** 链接保留当前筛选。新增 8 项测试（共 75 项）；Python 3.11–3.13 CI 通过；四语言 README 更新。
 
 - 2026-12-31 · [Release Scope](https://github.com/lsszz2100/release-scope/blob/main/tests/test_release_scope.py) — 测试用临时仓库现已隔离 Git 全局配置，原先因钩子失败的 9 项测试均已通过。 31 项通过，3 项跳过.
+
+- 2027-01-01 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/914160c2622426f0fdabec4bdd58c1e3f29bf546) — 修正了将 HEAD 全部跟踪路径误标为已更改路径的问题。 unittest ✅ 31 · ⏭ 3 (Hypothesis)
