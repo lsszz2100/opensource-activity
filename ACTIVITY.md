@@ -56,3 +56,5 @@ The initial version is available as [v0.1.0](https://github.com/lsszz2100/releas
 - 2026-12-31 · [Release Scope](https://github.com/lsszz2100/release-scope/blob/main/tests/test_release_scope.py) — Temporary Git repositories now ignore global Git settings during tests. A global hook previously broke nine tests. 31 passed, 3 skipped.
 
 - 2027-01-01 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/914160c2622426f0fdabec4bdd58c1e3f29bf546) — Corrected the misleading “changed” label for full HEAD scans. unittest ✅ 31 · ⏭ 3 (Hypothesis)
+
+- 2027-01-01 · [skilltrigger v0.5.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.5.0) — `--suggest` adds a description diagnosis: for each missed trigger the query words the description never says and the words it already shares, for each unwanted trigger the words the description shares with the query, and words repeated across two or more misses. The same section appears in `--md` output and a `suggestions` object in the JSON report (commit 6bc451e). 84 tests passed (13 new); CI green on Python 3.9–3.13; four-language README, CHANGELOG and ACTIVITY updated.

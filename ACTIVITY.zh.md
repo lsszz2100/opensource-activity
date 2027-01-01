@@ -54,3 +54,5 @@
 - 2026-12-31 · [Release Scope](https://github.com/lsszz2100/release-scope/blob/main/tests/test_release_scope.py) — 测试用临时仓库现已隔离 Git 全局配置，原先因钩子失败的 9 项测试均已通过。 31 项通过，3 项跳过.
 
 - 2027-01-01 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/914160c2622426f0fdabec4bdd58c1e3f29bf546) — 修正了将 HEAD 全部跟踪路径误标为已更改路径的问题。 unittest ✅ 31 · ⏭ 3 (Hypothesis)
+
+- 2027-01-01 · [skilltrigger v0.5.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.5.0) — `--suggest` 增加描述诊断：漏触发的查询列出描述从未写到的查询词和已共享的词，误触发的查询列出与描述共享的词，以及跨两条以上查询重复的词。同样内容进入 `--md` 小节和 JSON 报告的 `suggestions` 对象（提交 6bc451e）。84 项测试通过（新增 13 项），Python 3.9–3.13 CI 通过，更新四种语言的 README、CHANGELOG 与 ACTIVITY。

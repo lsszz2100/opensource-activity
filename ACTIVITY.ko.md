@@ -54,3 +54,5 @@
 - 2026-12-31 · [Release Scope](https://github.com/lsszz2100/release-scope/blob/main/tests/test_release_scope.py) — 테스트용 임시 저장소에서 전역 Git 설정을 격리했습니다. 전역 훅으로 실패하던 9건이 통과했습니다. 31건 통과, 3건 건너뜀.
 
 - 2027-01-01 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/914160c2622426f0fdabec4bdd58c1e3f29bf546) — HEAD 전체 검사 결과를 변경 경로로 잘못 표시하던 문제를 수정했습니다. unittest ✅ 31 · ⏭ 3 (Hypothesis)
+
+- 2027-01-01 · [skilltrigger v0.5.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.5.0) — `--suggest`가 설명 진단을 더합니다. 못 켜진 질의에는 설명에 없는 질의 단어와 이미 겹치는 단어, 엉뚱하게 켜진 질의에는 설명과 겹친 단어, 두 질의 이상에서 반복된 단어를 보여 줍니다. 같은 내용이 `--md` 절과 JSON 보고서 `suggestions` 객체에 들어갑니다(커밋 6bc451e). 테스트 84개 통과(신규 13개), Python 3.9–3.13 CI 통과, 4개 국어 README·CHANGELOG·ACTIVITY 갱신.
