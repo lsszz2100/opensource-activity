@@ -56,3 +56,5 @@
 - 2027-01-01 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/914160c2622426f0fdabec4bdd58c1e3f29bf546) — HEAD の全追跡パスを変更パスと表示する誤りを修正しました。 unittest ✅ 31 · ⏭ 3 (Hypothesis)
 
 - 2027-01-01 · [skilltrigger v0.5.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.5.0) — `--suggest` が説明の診断を加えます。発火しなかったクエリには説明に出てこないクエリの単語とすでに共有する単語、誤発火したクエリには説明と共有する単語、2 件以上のクエリで繰り返された単語を示します。同じ内容が `--md` の節と JSON レポートの `suggestions` オブジェクトに入ります（コミット 6bc451e）。テスト 84 件合格（新規 13 件）、Python 3.9–3.13 の CI 合格、4 言語の README・CHANGELOG・ACTIVITY を更新。
+
+- 2027-01-02 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/3fbd3fe0b72377916f49f97353b09e459473f0e3) — サブディレクトリから実行しても、既定の検査はリポジトリ全体のステージ済みファイルを対象にします。パスはルートからの相対表記です。 unittest ✅ 32 · ⏭ 3 (Hypothesis)

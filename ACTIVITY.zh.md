@@ -56,3 +56,5 @@
 - 2027-01-01 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/914160c2622426f0fdabec4bdd58c1e3f29bf546) — 修正了将 HEAD 全部跟踪路径误标为已更改路径的问题。 unittest ✅ 31 · ⏭ 3 (Hypothesis)
 
 - 2027-01-01 · [skilltrigger v0.5.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.5.0) — `--suggest` 增加描述诊断：漏触发的查询列出描述从未写到的查询词和已共享的词，误触发的查询列出与描述共享的词，以及跨两条以上查询重复的词。同样内容进入 `--md` 小节和 JSON 报告的 `suggestions` 对象（提交 6bc451e）。84 项测试通过（新增 13 项），Python 3.9–3.13 CI 通过，更新四种语言的 README、CHANGELOG 与 ACTIVITY。
+
+- 2027-01-02 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/3fbd3fe0b72377916f49f97353b09e459473f0e3) — 在子目录中运行时，默认检查仍覆盖整个仓库的暂存文件。路径相对于仓库根目录。 unittest ✅ 32 · ⏭ 3 (Hypothesis)

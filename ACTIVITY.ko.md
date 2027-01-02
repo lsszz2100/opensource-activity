@@ -56,3 +56,5 @@
 - 2027-01-01 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/914160c2622426f0fdabec4bdd58c1e3f29bf546) — HEAD 전체 검사 결과를 변경 경로로 잘못 표시하던 문제를 수정했습니다. unittest ✅ 31 · ⏭ 3 (Hypothesis)
 
 - 2027-01-01 · [skilltrigger v0.5.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.5.0) — `--suggest`가 설명 진단을 더합니다. 못 켜진 질의에는 설명에 없는 질의 단어와 이미 겹치는 단어, 엉뚱하게 켜진 질의에는 설명과 겹친 단어, 두 질의 이상에서 반복된 단어를 보여 줍니다. 같은 내용이 `--md` 절과 JSON 보고서 `suggestions` 객체에 들어갑니다(커밋 6bc451e). 테스트 84개 통과(신규 13개), Python 3.9–3.13 CI 통과, 4개 국어 README·CHANGELOG·ACTIVITY 갱신.
+
+- 2027-01-02 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/3fbd3fe0b72377916f49f97353b09e459473f0e3) — 하위 폴더에서 실행해도 기본 검사는 저장소 전체의 스테이지 파일을 확인합니다. 경로는 저장소 루트 기준입니다. unittest ✅ 32 · ⏭ 3 (Hypothesis)
