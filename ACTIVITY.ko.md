@@ -58,3 +58,5 @@
 - 2027-01-01 · [skilltrigger v0.5.0](https://github.com/lsszz2100/skilltrigger/releases/tag/v0.5.0) — `--suggest`가 설명 진단을 더합니다. 못 켜진 질의에는 설명에 없는 질의 단어와 이미 겹치는 단어, 엉뚱하게 켜진 질의에는 설명과 겹친 단어, 두 질의 이상에서 반복된 단어를 보여 줍니다. 같은 내용이 `--md` 절과 JSON 보고서 `suggestions` 객체에 들어갑니다(커밋 6bc451e). 테스트 84개 통과(신규 13개), Python 3.9–3.13 CI 통과, 4개 국어 README·CHANGELOG·ACTIVITY 갱신.
 
 - 2027-01-02 · [Release Scope](https://github.com/lsszz2100/release-scope/commit/3fbd3fe0b72377916f49f97353b09e459473f0e3) — 하위 폴더에서 실행해도 기본 검사는 저장소 전체의 스테이지 파일을 확인합니다. 경로는 저장소 루트 기준입니다. unittest ✅ 32 · ⏭ 3 (Hypothesis)
+
+- 2027-01-02 · [Claude-architect-Certification · 연습 퀴즈](https://github.com/lsszz2100/Claude-architect-Certification/commit/ded2f7726ac841d06957ace53b677f3b4e03382a) — Ch.26 Markdown 원본에서 만든 50문항 인터랙티브 퀴즈 웹앱: `docs/quiz.html`(단일 파일·오프라인) — 연습 모드(즉시 채점·해설·복습 챕터 링크), 시험 모드(문항당 2분 타이머·검토 표시·문제 번호판·일괄 채점·시간 종료 자동 제출), 도메인·문항 수·섞기 설정, 합격선 720점 기준 도메인별 정답률 결과표, 오답 노트·이어서 풀기(localStorage). `tools/build_quiz.py`가 파싱·검증 후 `docs/quiz.html`·`docs/quiz-data.json` 생성(`--check`로 최신성 검사), 테스트 21개 통과, README(한·영)·TOC·Ch.26 페이지에 링크. 공개 주소 https://lsszz2100.github.io/Claude-architect-Certification/quiz.html

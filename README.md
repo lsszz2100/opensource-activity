@@ -15,5 +15,6 @@ A public record of released tools, meaningful maintenance, validation and commun
 | [Grok Builders Kit](https://github.com/lsszz2100/grok-builders-kit) | Zero-dependency Python toolkit for the Grok API (api.grok.com): streaming, schema-guaranteed JSON, live search, image understanding, CLI and an MCP server. |
 | [Nunchi Agent](https://github.com/lsszz2100/nunchi-agent) | Grant and competition eligibility agent on LangChain Deep Agents: rule gate, quote checks, approval-gated email, gold-set evaluation, CSV · JSON · iCalendar exports (`/export.csv`, `/export.json`, `/export.ics`). |
 | [K-Shorts Studio](https://github.com/lsszz2100/kshorts-studio) | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM. Project library with status and length filters, CSV export; GitHub Actions CI runs 462 feature checks. |
+| [Claude Architect Certification](https://github.com/lsszz2100/Claude-architect-Certification) | Study guide for the Claude Certified Architect – Foundations (CCAR-F) exam with an interactive 50-question quiz web app (`docs/quiz.html`, offline; practice and timed exam modes, per-domain report, wrong-answer notebook) generated from the Markdown source. |
 
 See the language-specific activity records above for dated contributions.
